@@ -11,4 +11,5 @@ This repository implements an isetbio computational observer for threshold detec
 | [[Installation]] | Installing the project |
 | [[Tutorials]] | Tutorial scripts that illustrate the fundamentals of the calculations |
 | [[Computations]] | Implemented computations |
+| [[Output organization]] | How the output is organized |
 
