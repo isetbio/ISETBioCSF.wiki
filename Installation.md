@@ -10,4 +10,4 @@ at the Matlab prompt, and everything you need should just happen.
 
 If you do not want to load the ToolboxToolbox, you'll need to get and install a set of Matlab toolboxes that are available on gitHub, and then set the path and preferences appropriately.  You can look the file configuration/IBIOColorDetect.json file to get a list of the toolboxes you need, and then at the local hook template described above for what else you need to set up.  We recommend the ToolboxToolbox approach, but if you want to do it manually and get stuck, let us know and we'll try to help.
 
-As a test, once you think you have the project installed.    
+As a test, once you think you have the project installed, try running t_colorGaborScene.  It should run and produce various images of a color Gabor patch as well as the cone isomerizations that the patch results in.   
