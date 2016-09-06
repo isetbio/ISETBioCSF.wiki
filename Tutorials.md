@@ -5,7 +5,7 @@ The tutorials live in the tutorials folder of the respository. They are designed
 
 Each tutorial is implemented as a function that takes one or more parameters structures as input.  When run with no explicit input arguments, the tutorials set reasonable defaults so that the calculation runs fairly quickly for some toy cases.
 
-The tutorials or ordered and build up in complexity, so that calculations illustrated in early tutorials are then called as functions by later tutorials.  Some of the functions are more elaborated than what is illustrated in the tutorials, to allow them run faster or handle additional options.  The set of tutorials goes all the way from creating a Gabor stimulus to computing computational observer thresholds for a number of directions in the L-M cone contrast plane that may be compared with experimental results.
+The tutorials are ordered and build up in complexity, so that calculations illustrated in early tutorials are then called as functions by later tutorials.  Some of the functions are more elaborated than what is illustrated in the tutorials, to allow them run faster or handle additional options.  The set of tutorials goes all the way from creating a Gabor stimulus to computing computational observer thresholds for a number of directions in the L-M cone contrast plane that may be compared with experimental results.
 
 This repository currently assumes that you have some familiarity with human color vision and threshold psychophysics, but may be helpful for you to learn more even if you do not wish to do calculations of this sort yourself.
 
