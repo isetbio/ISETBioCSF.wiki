@@ -21,7 +21,7 @@ This repository currently assumes that you have some familiarity with human colo
 
 **t_colorGaborDetectFindPerformance** - Use an a computational observer to find thresholds. This reads the output of t_colorGaborConeCurrentEyeMovementsResponseInstances, and saves its output for t_plotColorGaborDetectThresholdsOnLMPlane.  A number of different observers are implemented.
 
-**t_plotColorGaborDetectThresholdsOnLMPlane **- Fit psychometric function to the output of t_colorGaborDetectFindPerformance and use this to plot an isodetection threshold contour in the LM plane, with an ellipse fit to it. This could be pretty easily generalized to other planes or full ellipsoids.
+**t_plotColorGaborDetectThresholdsOnLMPlane**- Fit psychometric function to the output of t_colorGaborDetectFindPerformance and use this to plot an isodetection threshold contour in the LM plane, with an ellipse fit to it. This could be pretty easily generalized to other planes or full ellipsoids.
 
 **t_colorThresholdEllipsoids** - This tutorial implements the model developed in Poirson & Wandell (1996) and allows one to visual color threshold ellipsoids for various choices of spatial frequency, according to that model. These threshold ellipsoids summarize one of the data sets we would like to model with the code in this repository.
 
