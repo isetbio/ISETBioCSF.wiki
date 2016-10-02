@@ -15,7 +15,7 @@ This repository currently assumes that you have some familiarity with human colo
 
 **t_colorGabor** - Shows how to make an isetbio scene representing a colored spot presented in an AO SLO and take it through to cone mosaic responses. This is one of the basic stimulus whose detection threshold we are modeling in this project. The code illustrated in this tutorial is encapsulated in function colorSceneCreate.
 
-**t_colorGaborConeAbsorptionMovie** - Shows how to take a temporally windowed color Gabor stimulus (Gaussian window) and compute a movie of the cone mosaic isomerizations at each time sampling point. This relies on function colorGaborSceneCreate.
+**t_coneIsomerizationsMovie** - Shows how to take a temporally windowed color Gabor stimulus (Gaussian window) and compute a movie of the cone mosaic isomerizations at each time sampling point. This relies on function colorGaborSceneCreate.
 
 **t_colorGaborConeCurrentEyeMovementsMovie** - This goes further and adds modeling of eye movements as well as the tranformation from absorption to the outer segment cone current. The functionality shown in this tutorial is encapsulated in the function colorDetectResponseInstanceFastConstruct, with the function containing some optimizations to make it run faster.
 
