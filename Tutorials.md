@@ -17,11 +17,11 @@ This repository currently assumes that you have some familiarity with human colo
 
 **t_coneIsomerizationsMovie** - Shows how to take a temporally windowed color Gabor stimulus (Gaussian window) and compute a movie of the cone mosaic isomerizations at each time sampling point. This relies on function colorGaborSceneCreate.
 
-**t_colorGaborConeCurrentEyeMovementsMovie** - This goes further and adds modeling of eye movements as well as the tranformation from absorption to the outer segment cone current. The functionality shown in this tutorial is encapsulated in the function colorDetectResponseInstanceFastConstruct, with the function containing some optimizations to make it run faster.
+**t_coneCurrentEyeMovementsMovie** - This goes further and adds modeling of eye movements as well as the tranformation from absorption to the outer segment cone current. The functionality shown in this tutorial is encapsulated in the function colorDetectResponseInstanceFastConstruct, with the function containing some optimizations to make it run faster.
 
-**t_colorGaborConeCurrentEyeMovementsResponseInstances** - For building classifiers, we need to get multiple noisy instances of the responses to stimuli. This shows how to get such instances, by calling function colorDetectResponseInstanceFastConstruct. It does so for multiple contrasts and color directions, and saves the instances for use by the colorGaborDetectFindPerformance tutorial immediately below. The output can be rather large.
+**t_coneCurrentEyeMovementsResponseInstances** - For building classifiers, we need to get multiple noisy instances of the responses to stimuli. This shows how to get such instances, by calling function colorDetectResponseInstanceFastConstruct. It does so for multiple contrasts and color directions, and saves the instances for use by the colorGaborDetectFindPerformance tutorial immediately below. The output can be rather large.
 
-**t_colorGaborDetectFindPerformance** - Use an a computational observer to find thresholds. This reads the output of t_colorGaborConeCurrentEyeMovementsResponseInstances, and saves its output for t_plotColorGaborDetectThresholdsOnLMPlane.  A number of different observers are implemented.
+**t_colorDetectFindPerformance** - Use an a computational observer to find thresholds. This reads the output of t_colorGaborConeCurrentEyeMovementsResponseInstances, and saves its output for later plotting.  A number of different observers are implemented.
 
 **t_plotColorGaborDetectThresholdsOnLMPlane**- Fit psychometric function to the output of t_colorGaborDetectFindPerformance and use this to plot an isodetection threshold contour in the LM plane, with an ellipse fit to it. This could be pretty easily generalized to other planes or full ellipsoids.
 
