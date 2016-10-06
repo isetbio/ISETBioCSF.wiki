@@ -28,3 +28,15 @@ This repository currently assumes that you have some familiarity with human colo
 **t_colorThresholdEllipsoids** - This tutorial implements the model developed in Poirson & Wandell (1996) and allows one to visual color threshold ellipsoids for various choices of spatial frequency, according to that model. These threshold ellipsoids summarize one of the data sets we would like to model with the code in this repository.
 
 **t_colorThresholdEllipsoidFit** - Illustrates how to fit an ellipsoid to color threshold data for a variety of directions in color space.
+
+## Using the tutorials
+
+If you want to see a complete calculation illustrated for just a few conditions, run these tutorials in order:
+
+t_coneCurrentEyeMovementsResponseInstances
+t_colorDetectFindPerformance
+t_plotDetectThresholdsOnLMPlane
+
+This will generate responses instances for a few modulations, find the performance as a function of contrast for each, fit the psychometric functions, and make a plot in the LM plane of the thresholds and an ellipse fit through them.  The contrasts are very coarsely sampled and the classifier training is done with just a few instances, so the actual numbers are not accurate.  But this sequence illustrates the pieces.
+
+Note that you have to run these in order because each saves out data needed by the next.
