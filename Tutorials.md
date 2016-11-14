@@ -11,9 +11,9 @@ This repository currently assumes that you have some familiarity with human colo
 
 ## Description of individual tutorials
 
-**t_colorGabor** - Shows how to make an isetbio scene representing a colored Gabor pattern presented on a calibrated CRT monitor and take it through to cone mosaic responses. This is one of the basic stimuli whose detection threshold we are modeling in this project. The code illustrated in this tutorial is encapsulated in function colorSceneCreate.
+**t_colorGabor** - Shows how to make an isetbio scene representing a colored Gabor pattern presented on a calibrated CRT monitor and take it through to cone mosaic responses. This is one of the basic stimuli whose detection threshold we are modeling in this project. The stimulus creation work in this tutorial is done inside function colorSceneCreate.
 
-**t_colorSpot** - Shows how to make an isetbio scene representing a colored spot presented in an AO SLO and take it through to cone mosaic responses. This is one of the basic stimulus whose detection threshold we are modeling in this project. The code illustrated in this tutorial is encapsulated in function colorSceneCreate.
+**t_colorSpot** - Shows how to make an isetbio scene representing a colored spot presented in an AO SLO and take it through to cone mosaic responses. This is one of the basic stimulus whose detection threshold we are modeling in this project. The stimulus creation work in this tutorial is done inside function colorSceneCreate.
 
 **t_coneIsomerizationsMovie** - Shows how to take a temporally windowed color Gabor stimulus (Gaussian window) and compute a movie of the cone mosaic isomerizations at each time sampling point. This relies on function colorGaborSceneCreate.
 
