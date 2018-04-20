@@ -2,11 +2,11 @@ The easiest way to install this project is to use the ToolboxToolbox.  To do tha
 
 Then check out this repository and put it somewhere on your system.
 
-Then you will need to copy the the local hook template file contained in the IBIOColorDetect project (it's in the configuration subfolder, called IBIOColorDetectLocalHookTemplate.m into your ToolboxToolbox local hooks folder (this is typically in a subdirectory of whatever Matlab returns from the userpath command, called localToolboxHooks).  Rename the template file IBIOColorDetect.m, and edit.  You need to change the variable projectBaseDir to point to where you have put the IBIOColorDetect directory on your computer, and change the outputBaseDir variable to point to where you'd like project output to get written on your system.  The latter should be outside of the folder that contains the IBIOColorDetect repository.
+Then you will need to copy the the local hook template file contained in the IBIOColorDetect project (it's in the configuration subfolder, called IBIOColorDetectLocalHookTemplate.m into your ToolboxToolbox local hooks folder (this is typically in a subdirectory of whatever Matlab returns from the userpath command, called localToolboxHooks).  Rename the template file IBIOColorDetectLocalHook.m, and edit.  You need to change the variable projectBaseDir to point to where you have put the IBIOColorDetect directory on your computer, and change the outputBaseDir variable to point to where you'd like project output to get written on your system.  The latter should be outside of the folder that contains the IBIOColorDetect repository.
 
 Once you have the ToolboxToolbox installed and have copied and edited the local hook, you should be able to type
 ```
-tbUse('IBIOColorDetect');
+tbUseProject('IBIOColorDetect');
 ```
 at the Matlab prompt, and everything you need should just happen.
 
