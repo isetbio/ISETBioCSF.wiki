@@ -1,6 +1,6 @@
-##Introduction
+## Introduction
 
-The computations live in the compute folder of the respository. They are designed to do real calculations.
+The computations live in the compute folder of the repository. They are designed to do real calculations.
 
 Each computation is implemented as a function and they generally take a set of key-value pair arguments to control parameters that they are run on.
 
