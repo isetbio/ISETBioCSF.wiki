@@ -41,6 +41,7 @@ If you want to see a complete calculation illustrated for just a few conditions,
 
 basic/t_coneCurrentEyeMovementsResponseInstances
 basic/t_colorDetectFindPerformance
+
 basic/t_plotDetectThresholdsOnLMPlane
 
 This will generate responses instances for a few modulations, find the performance as a function of contrast for each, fit the psychometric functions, and make a plot in the LM plane of the thresholds and an ellipse fit through them.  The contrasts are very coarsely sampled and the classifier training is done with just a few instances, so the actual numbers are not accurate.  But this sequence illustrates the pieces.
